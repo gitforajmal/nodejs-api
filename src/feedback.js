@@ -5,7 +5,7 @@ const router = Router();
 
 const feedbackAPIUrl = process.env.FEEDBACK_API_URL || 'http://localhost:3200/';
 
-router.get('/list', async (req, res) => {
+router.get('/', async (req, res) => {
     console.log('Fetching feedback data from remote server');
     try {
         const response = await axios.get(`${feedbackAPIUrl}remote/comments`);
